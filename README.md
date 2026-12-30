@@ -380,14 +380,14 @@ House-Price-Prediction-ML-Project/
 
 | Folder/File | Description |
 |---|---|
-| `notebooks/` | Contains the completed Machine Learning and Streamlit deployment notebooks. |
-| `data/` | Contains the original training and testing datasets and feature descriptions. |
-| `models/` | Stores the trained regression and classification models. |
-| `app/` | Contains the Streamlit web application. |
-| `power_bi/` | Contains the Power BI dashboard file. |
-| `images/` | Contains dashboard screenshots and visual previews. |
+| `Notebooks/` | Contains the completed Machine Learning and Streamlit deployment notebooks. |
+| `Data/` | Contains the original training and testing datasets and feature descriptions. |
+| `Models/` | Stores the trained regression and classification models. |
+| `App/` | Contains the Streamlit web application. |
+| `Power_Bi/` | Contains the Power BI dashboard file. |
+| `Images/` | Contains dashboard screenshots and visual previews. |
 | `README.md` | Provides project documentation and an overview. |
-| `requirements.txt` | Lists the Python dependencies required to run the project. |
+| `Requirements.txt` | Lists the Python dependencies required to run the project. |
 
 ## ⚙️ Installation and Setup Instructions
 
