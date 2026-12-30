@@ -490,9 +490,9 @@ Aspiring Data Analyst and Machine Learning Enthusiast.
 
 This project was developed as part of my learning journey in Data Analytics and Machine Learning, with the goal of applying theoretical knowledge to a practical end-to-end project.
 
-### Project Repository
+**GitHub:** [shresthayuvi07-glitch](https://github.com/shresthayuvi07-glitch)
 
-GitHub: [House Price Prediction – Machine Learning Project](https://github.com/YOUR-USERNAME/House-Price-Prediction-ML-Project)
+**Project Repository:** [House Price Prediction ML Project](https://github.com/shresthayuvi07-glitch/House-Price-Prediction-ML-Project)
 
 ### Acknowledgements
 
