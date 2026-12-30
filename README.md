@@ -263,7 +263,8 @@ The Original Random Forest Classifier was selected as the final classification m
 | Tuned Lasso Regression | R² Score | 0.8951 |
 | Original Random Forest Classifier | Accuracy | 0.8870 |
 | Original Random Forest Classifier | Precision | 0.8908 |
-| Original Random Forest Classifier | Recall | 0.
+| Original Random Forest Classifier | Recall | 0.8870 |
+| Original Random Forest Classifier | F1 Score | 0.8883 |
 
 ## 📊 Power BI Dashboard and Visualization
 
