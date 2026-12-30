@@ -306,7 +306,7 @@ It includes:
 
 Screenshots of all three dashboard pages are available in the `images/` folder.
 
-The complete Power BI dashboard file is available in the `power_bi/` folder for download and interactive exploration using
+The complete Power BI dashboard file is available in the `power_bi/` folder for download and interactive exploration using the complete Power BI dashboard file is available in the repository for download and interactive exploration using Power BI Desktop.
 
 ## 🌐 Streamlit Web Application
 
