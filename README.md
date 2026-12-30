@@ -395,57 +395,27 @@ Follow the steps below to set up and run the House Price Prediction project on y
 
 ### 1. Clone the Repository
 
-Open your terminal or command prompt and run:
-
 ```bash
-git clone https://github.com/YOUR-USERNAME/House-Price-Prediction-ML-Project.git
+git clone https://github.com/shresthayuvi07-glitch/House-Price-Prediction-ML-Project.git
 ```
 
-Navigate to the project directory:
+### 2. Navigate to the Project Folder
 
 ```bash
 cd House-Price-Prediction-ML-Project
 ```
 
-### 2. Create a Virtual Environment (Optional)
-
-Create a virtual environment:
-
-```bash
-python -m venv venv
-```
-
-Activate the environment.
-
-**Windows:**
-
-```bash
-venv\Scripts\activate
-```
-
-**Mac/Linux:**
-
-```bash
-source venv/bin/activate
-```
-
 ### 3. Install Required Libraries
 
-Install the project dependencies using:
-
 ```bash
-pip install -r requirements.txt
+pip install -r Requirements.txt
 ```
 
 ### 4. Run the Streamlit Application
 
-Launch the application using:
-
 ```bash
-streamlit run app/app.py
+streamlit run App/app.py
 ```
-
-The application will open in your default web browser.
 
 ### 5. Explore the Project
 
