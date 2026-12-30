@@ -1,0 +1,19 @@
+# Core Data Analysis Libraries
+pandas
+numpy
+
+# Data Visualization
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+
+# Model Saving and Loading
+joblib
+
+# Web Application
+streamlit
+
+# Notebook Environment
+jupyter
