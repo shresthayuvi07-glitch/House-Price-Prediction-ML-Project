@@ -350,31 +350,30 @@ The project repository is organized into separate folders to maintain a clear st
 ```text
 House-Price-Prediction-ML-Project/
 │
-├── notebooks/
-│   ├── House_Price_Prediction.ipynb
-│   └── House_Price_Prediction_Streamlit_Deployment.ipynb
+├── App/
+│   └── app.py
 │
-├── data/
+├── Data/
 │   ├── train.csv
 │   ├── test.csv
 │   └── data_description.txt
 │
-├── models/
+├── Images/
+│
+├── Models/
 │   ├── final_regression_model.pkl
 │   └── final_classification_model.pkl
 │
-├── app/
-│   └── app.py
+├── Notebooks/
+│   └── House_Price_Prediction_Streamlit_Deployment.ipynb
 │
-├── power_bi/
-│   └── Power BI Dashboard (.pbix)
+├── Power BI Dashboard/
 │
-├── images/
-│   └── Power BI Dashboard Screenshots (.png)
+├── Reports and Documentation/
 │
 ├── README.md
 │
-└── requirements.txt
+└── Requirements.txt
 ```
 
 ### Folder Descriptions
