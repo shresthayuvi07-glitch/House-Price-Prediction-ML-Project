@@ -338,7 +338,7 @@ The Streamlit application and its deployment notebook are available in the repos
 
 The Streamlit application and its deployment notebook are available in the repository:
 
-- `app/app.py` – Main Streamlit application.
+- `App/app.py` – Main Streamlit application.
 - `notebooks/House_Price_Prediction_Streamlit_Deployment.ipynb` – Deployment notebook.
 
 The trained model files are stored in the `models/` folder.
